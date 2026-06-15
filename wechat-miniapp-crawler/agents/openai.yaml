@@ -1,0 +1,6 @@
+interface:
+  display_name: "WeChat Mini Program Crawler"
+  short_description: "Extract product tables from PC WeChat mini program caches."
+  default_prompt: "Use $wechat-miniapp-crawler to extract product data from the WeChat mini program I just opened and export it to Excel."
+policy:
+  allow_implicit_invocation: true
